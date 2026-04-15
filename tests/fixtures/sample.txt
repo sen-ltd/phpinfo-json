@@ -1,0 +1,32 @@
+phpinfo()
+PHP Version => 8.2.20
+
+System => Linux fixture 6.1.0-fake #1 SMP x86_64
+Build Date => Jan  1 2026 00:00:00
+Server API => Command Line Interface
+Configuration File (php.ini) Path => /usr/local/etc/php
+
+Core
+
+Directive => Local Value => Master Value
+allow_url_fopen => On => On
+default_mimetype => text/html => text/html
+display_errors => Off => On
+memory_limit => 256M => 128M
+open_basedir => no value => no value
+
+opcache
+
+Directive => Local Value => Master Value
+opcache.enable => On => On
+opcache.memory_consumption => 128 => 128
+
+PDO
+
+PDO support => enabled
+PDO drivers => mysql, sqlite
+
+json
+
+json support => enabled
+json version => 8.2.20
