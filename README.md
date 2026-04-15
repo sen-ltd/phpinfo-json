@@ -155,3 +155,9 @@ docker run --rm --entrypoint /app/vendor/bin/phpunit phpinfo-json \
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/parsing-phpinfo-in-pure-php-or-how-to-diff-two-containers-43j8
+<!-- /sen-publish:links -->
